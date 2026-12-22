@@ -50,6 +50,5 @@ These files should NEVER be committed:
 ## Security Reviews
 
 All PRs are automatically reviewed by:
-- Amazon Q Developer (security findings)
 - GitHub security scanning
 - npm audit
