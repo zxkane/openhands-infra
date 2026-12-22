@@ -449,4 +449,3 @@ CI/CD: `.github/workflows/security-scan.yml` runs on push/PR with npm audit, Che
 
 - `ci.yml`: Build + all unit tests (Jest + pytest)
 - Security scans: SAST, npm audit, secrets detection
-- Amazon Q Developer: Automated code review
